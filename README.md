@@ -39,3 +39,4 @@ npm install --save-dev esbuild
 #
 
 cenarios.feature apresenta os cenários referente ao item 1 do case.
+case.feature apresenta o desafio dos clicks.
