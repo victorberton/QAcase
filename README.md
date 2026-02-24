@@ -1,5 +1,3 @@
-# NTT Data Business Solutions Brazil
-## GrupoSC Test automation
 #
 ##### Authors: Victor Berton
 #
@@ -40,15 +38,4 @@ npm install --save-dev @bahmutov/cypress-esbuild-preprocessor
 npm install --save-dev esbuild
 #
 
-### Ambientes utilizados
-* baseUrl - a configuração pode ser encontrada no arquivo cypress.config.js. 
-
-### Relatórios
-* O Cypress gera relatórios de teste automaticamente quando executado no modo headless (cypress run). Em caso de falhas, ele captura capturas de tela e vídeos para ajudar a depurar problemas. Esses arquivos são salvos em cypress/screenshots/ e cypress/videos/. Você pode personalizar relatórios e configurar pastas e formatos em cypress.config.js. Isso torna as evidências dos testes claras e fáceis de manter..
-* Nós customizamos o processo de screenshots em um único diretório nomeado com a data atual + suíte de teste, melhorando a rastreabilidade.
-
-### Cenários
-Aqui está um overview da cobertura de cenários dos testes automatizados
-Para editar os dados de cada cenário, basta alterar
-
-# ...
+cenarios.feature apresenta os cenários referente ao item 1 do case.
